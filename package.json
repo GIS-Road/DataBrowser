@@ -1,0 +1,54 @@
+{
+  "name": "pg-ingest-studio",
+  "productName": "PG 数据入库管理工具",
+  "version": "0.1.0",
+  "description": "面向 PostgreSQL / PostGIS 的数据连接、浏览复核与受控入库桌面工具",
+  "main": "src/main/index.cjs",
+  "author": "阿长",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.cjs",
+    "build": "vite build",
+    "start": "npm run build && node scripts/run-electron.cjs .",
+    "dist": "npm run build && electron-builder --win",
+    "check": "node scripts/check.cjs",
+    "smoke": "npm run build && node scripts/run-electron.cjs scripts/smoke-app"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0",
+    "vite": "^8.4.1",
+    "vue": "^3.5.46"
+  },
+  "build": {
+    "appId": "cn.gis.pgingest",
+    "productName": "PG 数据入库管理工具",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "src/main/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "arch": [
+        "x64"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}

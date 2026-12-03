@@ -1,0 +1,6 @@
+{
+  "name": "pg-ingest-smoke",
+  "version": "1.0.0",
+  "private": true,
+  "main": "smoke.cjs"
+}
