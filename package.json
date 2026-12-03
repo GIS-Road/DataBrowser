@@ -1,10 +1,10 @@
 {
-  "name": "pg-ingest-studio",
+  "name": "DataBrowser",
   "productName": "PG 数据入库管理工具",
   "version": "0.1.0",
-  "description": "面向 PostgreSQL / PostGIS 的数据连接、浏览复核与受控入库桌面工具",
+  "description": "面向 PostgreSQL / PostGIS 的数据入库管理工具",
   "main": "src/main/index.cjs",
-  "author": "阿长",
+  "author": "GIS之路",
   "license": "MIT",
   "private": true,
   "scripts": {
@@ -27,7 +27,7 @@
   },
   "build": {
     "appId": "cn.gis.pgingest",
-    "productName": "PG 数据入库管理工具",
+    "productName": "数据入库管理工具",
     "directories": {
       "output": "release"
     },
