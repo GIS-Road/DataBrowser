@@ -44,7 +44,7 @@ function createWindow() {
     titleBarStyle: 'hidden',
     backgroundColor: '#F7FAFD',
     show: false,
-    title: 'PG 数据入库管理工具',
+    title: 'DataBrowser 数据入库管理工具',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,
